@@ -1,0 +1,77 @@
+SYSTEM DIAGNOSTIC REPORT-----------------------------
+    Command: python -c import time; time.sleep(10)
+    Status: TIMEOUT
+    ReturnCode: None
+    Stdout: 
+    StdError:  
+        
+    Command: whoami
+    Status: SUCCESS
+    ReturnCode: 0
+    Stdout: kailas\navee
+
+    StdError:  
+        
+    Command: pwd
+    Status: SUCCESS
+    ReturnCode: 0
+    Stdout: /c/Users/navee/Documents/Github_sowmya/my_repo/Python-30-days
+
+    StdError:  
+        
+    Command: git status
+    Status: SUCCESS
+    ReturnCode: 0
+    Stdout: On branch main
+Your branch is up to date with 'origin/main'.
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   day-10/day10.py
+	modified:   day-13/production_audit.py
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	day-15/
+	day-16/
+	day-17/
+	day-18/
+	day-19/
+	day-20/
+	day-21/
+	day-22/
+	day-23/
+	day-24/
+	day-25/
+	day-26/
+	day-27/
+	day-28/
+	day-29/
+	day-30/
+	server_audit.log
+
+no changes added to commit (use "git add" and/or "git commit -a")
+
+    StdError:  
+        
+    Command: git whoami
+    Status: FAILED
+    ReturnCode: 1
+    Stdout: 
+    StdError: git: 'whoami' is not a git command. See 'git --help'.
+ 
+        
+    Command: whoamii
+    Status: NOT_FOUND
+    ReturnCode: None
+    Stdout: 
+    StdError: [WinError 2] The system cannot find the file specified 
+        
+Command Executed Summary
+-----------------------------
+Total Command executed: 6
+Successful Command count: 3
+Failed Command count: 1
+Time out Command count: 1
+Not Found Command count: 1
