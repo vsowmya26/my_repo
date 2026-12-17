@@ -1,0 +1,12 @@
+2026-12-09 19:09:20,032 - ERROR - Disk space critical on web-02: 90%
+2026-12-09 19:09:20,032 - WARNING - CPU usage warning on web-02: 85%
+2026-12-09 19:09:20,033 - CRITICAL - High CPU usage on db-01: 95%
+2026-12-09 19:09:20,033 - ERROR - Disk space critical on db-01: 96%
+2026-12-09 19:09:20,033 - WARNING - CPU usage warning on db-01: 95%
+2026-12-09 19:14:03,239 - INFO -  web-01  CPU: 45%, Disk: 60%
+2026-12-09 19:14:03,242 - ERROR - Disk space critical on web-02: 90%
+2026-12-09 19:14:03,243 - WARNING - CPU usage warning on web-02: 85%
+2026-12-09 19:14:03,243 - CRITICAL - High CPU usage on db-01: 95%
+2026-12-09 19:14:03,244 - ERROR - Disk space critical on db-01: 96%
+2026-12-09 19:14:03,244 - WARNING - CPU usage warning on db-01: 95%
+2026-12-09 19:14:03,244 - INFO -  app-01  CPU: 30%, Disk: 40%

@@ -25,7 +25,14 @@ parents=True
 Creates missing parent directories as well as the target directory.
 
 shutil.copy() copies file contents and permission mode.
-
-
-
 shutil.copy2() copies file contents and attempts to preserve additional metadata, including modification and access timestamps.
+
+Path.cwd() - Returns the current working directory from which the Python process is running.
+Path(__file__).resolve().parent - Returns the absolute directory path containing the currently executing Python script..
+
+Path("logs").glob("*.log") - Finds .log files directly inside logs (non-recursive).
+Path("logs").rglob("*.log") -Finds .log files inside logs and all its nested subdirectories (recursive).
+
+directory.mkdir(parents=True, exist_ok=True) 
+parents= True -> It means Python creates any missing parent directories in the specified path.
+exist_ok = True -> It prevents FileExistsError when the target directory already exists.

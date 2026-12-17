@@ -12,29 +12,30 @@ try:
             reason = []
             if server["environment"] == "production" :
                 prod_server_list.append(server["server_name"])
-                if server["status"] == "unkown":
-                    server["severity"] = "UNKOWN"
+                if server["status"] == "unknown":
+                    server["severity"] = "UNKNOWN"
+                    reason.append("Unknown server status")
                 elif server["status"] == "stopped":
                     server["severity"] = "MAINTENANCE"
                     reason.append("Server status is stopped")
-                else:
-                    if  server["status"] == "running":
+                elif server["status"] == "running":
                         if server["cpu"] > 95 or server["memory"] > 95 or server["disk"] > 95:
                             server["severity"] = "CRITICAL"
                         elif server["cpu"] > 80 or server["memory"] > 85 or server["disk"] > 90:
                             server["severity"] = "WARNING"
                         else:
                             server["severity"] = "HEALTHY"
-    
+
                         if server["cpu"] > 80:
                             reason.append("CPU above 80%") 
-    
+
                         if server["memory"] > 85:
                             reason.append("Memory above 85%")
-    
+
                         if server["disk"] > 90:
                             reason.append("Disk above 90%")
-
+                else:
+                    print("No metrics found")
 
                 server["reason"] = ", ".join(reason)
 

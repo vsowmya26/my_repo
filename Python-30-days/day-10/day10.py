@@ -12,4 +12,9 @@
 # To test the module without needing it to import in another file for testing
 
 # What happens when you import a Python module? Does the entire module execute?
-# When we import entire module , it wont get execute completly , specific function which we call in the script gets executed
+# When a Python module is imported for the first time in a process, Python executes its top-level statements and definitions. Function bodies execute only when called. The if __name__ == "__main__": block executes only when that file is run as the main program.
+
+# Remember these three rules:
+# - On import: Python executes top-level statements and function/class definitions in the module.
+# - On function call: The function body executes.
+# - Main guard: The code inside if __name__ == "__main__": executes only when that file is run directly, not when imported.
